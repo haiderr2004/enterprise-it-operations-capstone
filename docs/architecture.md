@@ -17,7 +17,7 @@ The IT team is responsible for:
 
 ## Logical design
 
-```text
+```
                          Internet
                              |
                          OPNsense
@@ -35,6 +35,8 @@ The IT team is responsible for:
    Application servers   Monitoring services   Security services
    osTicket and LAMP     Prometheus/Grafana    Nessus scanner
                          Alertmanager
+```
+
 Core components
 Area	Implementation
 Virtualization	VMware Workstation
