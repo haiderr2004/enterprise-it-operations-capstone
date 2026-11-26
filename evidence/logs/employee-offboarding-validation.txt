@@ -1,0 +1,16 @@
+SupportOps Toolkit Offboarding Validation
+
+Script: Disable-Employee.ps1
+Test account: test.user
+Reason: Test offboarding
+
+Validation performed:
+- WhatIf mode completed successfully without making changes
+- Existing account and managed group membership were detected
+- Account was disabled successfully
+- IT-Staff membership was removed
+- Offboarding description was added
+- Get-ADUser confirmed Enabled = False
+- Get-ADUser confirmed no remaining department group membership
+
+No passwords or secrets were recorded.
