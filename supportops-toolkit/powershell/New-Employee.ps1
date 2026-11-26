@@ -65,8 +65,7 @@ try {
         -ErrorAction Stop | Out-Null
 
     $existingUser = Get-ADUser `
-        -Identity $SamAccountName `
-        -ErrorAction SilentlyContinue
+    -Filter "SamAccountName -eq '$SamAccountName'"
 
     if ($null -ne $existingUser) {
         throw "The account '$SamAccountName' already exists."
