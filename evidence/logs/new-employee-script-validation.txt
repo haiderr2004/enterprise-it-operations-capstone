@@ -1,0 +1,17 @@
+SupportOps Toolkit Validation
+
+Script: New-Employee.ps1
+Test account: test.user
+Department: IT
+
+Validation performed:
+- WhatIf mode completed successfully without making changes
+- Account was created in the IT organizational unit
+- Account was enabled
+- Password change was required at first sign-in
+- Account was added to IT-Staff
+- Account verification succeeded with Get-ADUser
+- Group membership verification succeeded with Get-ADGroupMember
+- End-to-end client sign-in and IT drive mapping test pending/completed
+
+No passwords were recorded.
