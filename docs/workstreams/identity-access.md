@@ -122,3 +122,25 @@ The NAIT tenant is not modified or used for administration practice.
 ## Interview explanation
 
 I designed the identity workflow around least privilege and repeatability. A user is placed into the correct organizational unit, assigned to a department security group, and receives access through group-based permissions. I verify both the access that should work and the access that should be denied. For cloud identity, I practiced creating test users, assigning groups, changing temporary passwords, and registering MFA in a separate lab tenant.
+
+## Completed validation
+
+### Alice Smith
+
+- Signed in successfully as an IT user
+- Received the `I:` IT department drive
+- `Corp_Mapped_Drives` applied successfully
+- Membership in `IT-Staff` was confirmed
+
+### Bob Jones
+
+- Signed in successfully as an HR user
+- Received the `H:` HR department drive
+- Did not receive the `I:` IT drive
+- Group Policy applied the correct department mapping
+
+### Result
+
+Department-based access provisioning worked as designed. Users received the drive mapping associated with their security group, demonstrating Group Policy preferences, security-group targeting, and least-privilege access.
+
+Status: Verified

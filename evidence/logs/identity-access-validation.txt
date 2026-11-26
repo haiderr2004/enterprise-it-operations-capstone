@@ -1,0 +1,15 @@
+Identity and Access Validation
+
+Test user: Bob Jones
+Department: HR
+Expected access: HR resources only
+
+Observed result:
+- Group Policy update completed successfully
+- H: mapped to the HR share
+- I: IT drive was not mapped
+- User session successfully authenticated
+- Department-based drive targeting worked as designed
+
+Conclusion:
+The HR security group and Group Policy item-level targeting correctly provisioned department-specific access.
